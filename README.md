@@ -1,4 +1,4 @@
-# Problem Set 6 — Обработка файла mailbox.txt на Python
+# Problem Set 6: Обработка файла mailbox.txt на Python
 
 Выполнил: Bakdaulet Yerzhanuly
 
